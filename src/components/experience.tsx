@@ -1,9 +1,26 @@
 import { Badge } from "@/components/ui/badge"
-import { CalendarDays, MapPin, Briefcase, Users, Shield, Terminal } from "lucide-react"
+import { CalendarDays, MapPin, Briefcase, Users, Shield, Terminal, Ship } from "lucide-react"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import Image from "next/image"
 
 const experiences = [
+  {
+    organization: "PING",
+    role: "Supply Chain Intern",
+    type: "Internship",
+    location: "Phoenix, AZ",
+    duration: "May 2026 – Present",
+    summary: "Building Python automation and Power BI reporting for transportation planning, inbound freight, and retail replenishment.",
+    highlights: [
+      "Built Python transportation planning automation that combines purchase-order shipment data with item-level MRP safety stock turns to recommend ocean or air on 500+ PO lines per run, saving planners about 12.5 hours a week; validated line for line against planners' actual decisions",
+      "Rebuilt a Power BI space allocation report that forecasts inbound freight volume by week, port, and ship mode so logistics can reserve space before vendors book; raised carton-data coverage from 69% to 91.6% of open PO lines",
+      "Developed a retail replenishment application to calculate store- and product-level reorder points and target stock levels from sales, inventory, incoming orders, and lead times; flags stockouts and low coverage",
+      "Participate in PING's company-wide AI Center of Excellence (COE) and work with its Enablement Team",
+    ],
+    skills: ["Python", "Power BI", "Transportation Planning", "Freight Volume Forecasting", "Replenishment Planning", "MRP"],
+    accent: "neo-green",
+    icon: Ship,
+  },
   {
     organization: "Superbo",
     role: "Data Analyst Intern",
