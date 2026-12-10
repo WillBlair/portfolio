@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge"
-import { CalendarDays, MapPin, Briefcase, Users, Shield, Terminal, Ship } from "lucide-react"
+import { CalendarDays, MapPin, Briefcase, Users, Shield, Terminal } from "lucide-react"
 import { ScrollReveal } from "@/components/scroll-reveal"
 import Image from "next/image"
 
@@ -18,8 +18,9 @@ const experiences = [
       "Participate in PING's company-wide AI Center of Excellence (COE) and work with its Enablement Team",
     ],
     skills: ["Python", "Power BI", "Transportation Planning", "Freight Volume Forecasting", "Replenishment Planning", "MRP"],
-    accent: "neo-green",
-    icon: Ship,
+    accent: "bg-foreground",
+    icon: Briefcase,
+    logo: "/pinglogo.svg",
   },
   {
     organization: "Superbo",
